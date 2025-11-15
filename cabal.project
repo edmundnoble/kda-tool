@@ -32,8 +32,8 @@ source-repository-package
 source-repository-package
     type: git
     location: https://github.com/kadena-io/pact.git
-    tag: a1c7906efbf32095883e71594a53a21162fbe5a7
-    --sha256: sha256-Mtgz/ilxa81TDUoBKQv5x3BlOftFjNV1Ak0uYzSguNQ=
+    tag: ebad60e2d17a1e5c1635a3929d730b1dbaa6e587
+    --sha256: sha256-2iTFP/6EfTJRAn7PO0TsCWz/IyEdxiOhZGEE+3WQR/Y=
 
 source-repository-package
   type: git
@@ -44,5 +44,5 @@ source-repository-package
 source-repository-package
   type: git
   location: https://github.com/kadena-io/kadena-ethereum-bridge.git
-  tag: a32d901e4a79be62af9c27c01152c9a4c3912a62
-  --sha256: sha256-xdawv/tdjh61MbJKcBqm9Fje36+gVljuZsAxOTX1gP0=
+  tag: 96bff6b35b2a2b6bf63f9d19b536f0c61102be36
+  --sha256: sha256-mHxO7vPsfsdSxbnobiS0MT87egrn5SuHoQ5NCiEi9DM=
